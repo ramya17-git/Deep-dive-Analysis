@@ -1,0 +1,501 @@
+Date,City,Event,People_Count,Severity
+2026-01-01,Kolkata,Sports Event,1067,Medium
+2026-01-02,Chennai,Sports Event,1844,High
+2026-01-03,Mumbai,Religious Festival,427,Low
+2026-01-04,Delhi,Religious Festival,1244,Medium
+2026-01-05,Delhi,Concert,1181,Medium
+2026-01-06,Delhi,Religious Festival,1124,Medium
+2026-01-07,Bangalore,Sports Event,866,Medium
+2026-01-08,Bangalore,Sports Event,527,Low
+2026-01-09,Delhi,Concert,1495,Medium
+2026-01-10,Kolkata,Religious Festival,631,Medium
+2026-01-11,Bangalore,Concert,757,Medium
+2026-01-12,Chennai,Sports Event,1768,High
+2026-01-13,Mumbai,Religious Festival,3258,High
+2026-01-14,Mumbai,Religious Festival,1827,High
+2026-01-15,Chennai,Religious Festival,3225,High
+2026-01-16,Chennai,Sports Event,900,Medium
+2026-01-17,Chennai,Concert,2994,High
+2026-01-18,Delhi,Sports Event,1358,Medium
+2026-01-19,Chennai,Concert,552,Low
+2026-01-20,Mumbai,Religious Festival,976,Medium
+2026-01-21,Chennai,Concert,713,Medium
+2026-01-22,Kolkata,Religious Festival,3221,High
+2026-01-23,Chennai,Religious Festival,1058,Medium
+2026-01-24,Delhi,Concert,1276,Medium
+2026-01-25,Chennai,Religious Festival,1020,Medium
+2026-01-26,Delhi,Sports Event,3158,High
+2026-01-27,Kolkata,Sports Event,408,Low
+2026-01-28,Kolkata,Sports Event,1881,High
+2026-01-29,Chennai,Concert,2809,High
+2026-01-30,Mumbai,Concert,300,Low
+2026-01-31,Mumbai,Concert,2821,High
+2026-02-01,Chennai,Religious Festival,3490,High
+2026-02-02,Bangalore,Concert,3393,High
+2026-02-03,Chennai,Concert,2690,High
+2026-02-04,Kolkata,Religious Festival,2776,High
+2026-02-05,Bangalore,Concert,936,Medium
+2026-02-06,Chennai,Sports Event,482,Low
+2026-02-07,Bangalore,Concert,2709,High
+2026-02-08,Kolkata,Religious Festival,2504,High
+2026-02-09,Kolkata,Sports Event,1964,High
+2026-02-10,Delhi,Concert,1367,Medium
+2026-02-11,Mumbai,Religious Festival,1198,Medium
+2026-02-12,Delhi,Religious Festival,2593,High
+2026-02-13,Kolkata,Concert,2773,High
+2026-02-14,Chennai,Sports Event,2462,High
+2026-02-15,Bangalore,Concert,2535,High
+2026-02-16,Kolkata,Religious Festival,1740,High
+2026-02-17,Bangalore,Religious Festival,1800,High
+2026-02-18,Mumbai,Concert,2843,High
+2026-02-19,Delhi,Concert,1356,Medium
+2026-02-20,Mumbai,Concert,625,Medium
+2026-02-21,Kolkata,Concert,1651,High
+2026-02-22,Chennai,Religious Festival,530,Low
+2026-02-23,Bangalore,Religious Festival,1256,Medium
+2026-02-24,Chennai,Sports Event,3212,High
+2026-02-25,Bangalore,Concert,3020,High
+2026-02-26,Delhi,Concert,1668,High
+2026-02-27,Mumbai,Concert,1275,Medium
+2026-02-28,Bangalore,Concert,1519,High
+2026-03-01,Mumbai,Concert,3067,High
+2026-03-02,Bangalore,Religious Festival,1719,High
+2026-03-03,Bangalore,Sports Event,1740,High
+2026-03-04,Chennai,Sports Event,2252,High
+2026-03-05,Delhi,Sports Event,1588,High
+2026-03-06,Bangalore,Concert,1961,High
+2026-03-07,Kolkata,Concert,1128,Medium
+2026-03-08,Mumbai,Religious Festival,1694,High
+2026-03-09,Delhi,Concert,1086,Medium
+2026-03-10,Delhi,Sports Event,2763,High
+2026-03-11,Bangalore,Sports Event,2461,High
+2026-03-12,Mumbai,Concert,2683,High
+2026-03-13,Delhi,Sports Event,692,Medium
+2026-03-14,Delhi,Sports Event,387,Low
+2026-03-15,Delhi,Religious Festival,2944,High
+2026-03-16,Mumbai,Sports Event,964,Medium
+2026-03-17,Kolkata,Concert,2035,High
+2026-03-18,Bangalore,Sports Event,2304,High
+2026-03-19,Bangalore,Sports Event,2646,High
+2026-03-20,Bangalore,Religious Festival,1576,High
+2026-03-21,Delhi,Religious Festival,1621,High
+2026-03-22,Bangalore,Religious Festival,3196,High
+2026-03-23,Chennai,Religious Festival,2737,High
+2026-03-24,Bangalore,Concert,1694,High
+2026-03-25,Bangalore,Religious Festival,1405,Medium
+2026-03-26,Mumbai,Concert,1131,Medium
+2026-03-27,Bangalore,Religious Festival,2794,High
+2026-03-28,Bangalore,Sports Event,1569,High
+2026-03-29,Bangalore,Sports Event,332,Low
+2026-03-30,Chennai,Concert,3015,High
+2026-03-31,Mumbai,Sports Event,2486,High
+2026-04-01,Chennai,Concert,2019,High
+2026-04-02,Chennai,Religious Festival,477,Low
+2026-04-03,Kolkata,Sports Event,1754,High
+2026-04-04,Delhi,Religious Festival,1579,High
+2026-04-05,Delhi,Concert,1538,High
+2026-04-06,Mumbai,Religious Festival,2995,High
+2026-04-07,Kolkata,Concert,2173,High
+2026-04-08,Delhi,Sports Event,2240,High
+2026-04-09,Kolkata,Religious Festival,867,Medium
+2026-04-10,Delhi,Concert,2864,High
+2026-04-11,Mumbai,Sports Event,1330,Medium
+2026-04-12,Bangalore,Sports Event,1500,High
+2026-04-13,Bangalore,Religious Festival,1896,High
+2026-04-14,Chennai,Sports Event,1041,Medium
+2026-04-15,Bangalore,Religious Festival,914,Medium
+2026-04-16,Chennai,Sports Event,1805,High
+2026-04-17,Chennai,Sports Event,1941,High
+2026-04-18,Mumbai,Sports Event,1653,High
+2026-04-19,Mumbai,Concert,889,Medium
+2026-04-20,Kolkata,Religious Festival,1139,Medium
+2026-04-21,Bangalore,Concert,3366,High
+2026-04-22,Delhi,Religious Festival,540,Low
+2026-04-23,Chennai,Concert,464,Low
+2026-04-24,Delhi,Sports Event,1346,Medium
+2026-04-25,Bangalore,Sports Event,3381,High
+2026-04-26,Bangalore,Religious Festival,400,Low
+2026-04-27,Kolkata,Concert,1227,Medium
+2026-04-28,Mumbai,Concert,2666,High
+2026-04-29,Delhi,Concert,982,Medium
+2026-04-30,Mumbai,Religious Festival,3127,High
+2026-05-01,Chennai,Religious Festival,2359,High
+2026-05-02,Bangalore,Religious Festival,3328,High
+2026-05-03,Bangalore,Concert,1455,Medium
+2026-05-04,Chennai,Concert,933,Medium
+2026-05-05,Bangalore,Religious Festival,1583,High
+2026-05-06,Delhi,Religious Festival,1627,High
+2026-05-07,Delhi,Religious Festival,1672,High
+2026-05-08,Delhi,Sports Event,3474,High
+2026-05-09,Chennai,Concert,3299,High
+2026-05-10,Delhi,Religious Festival,3238,High
+2026-05-11,Kolkata,Sports Event,1230,Medium
+2026-05-12,Delhi,Religious Festival,1818,High
+2026-05-13,Kolkata,Religious Festival,1742,High
+2026-05-14,Delhi,Sports Event,3383,High
+2026-05-15,Bangalore,Concert,1748,High
+2026-05-16,Mumbai,Religious Festival,778,Medium
+2026-05-17,Chennai,Concert,2951,High
+2026-05-18,Delhi,Sports Event,1838,High
+2026-05-19,Chennai,Concert,1825,High
+2026-05-20,Mumbai,Religious Festival,1691,High
+2026-05-21,Kolkata,Concert,945,Medium
+2026-05-22,Mumbai,Concert,1847,High
+2026-05-23,Delhi,Concert,1446,Medium
+2026-05-24,Bangalore,Concert,3136,High
+2026-05-25,Chennai,Sports Event,576,Low
+2026-05-26,Chennai,Sports Event,2833,High
+2026-05-27,Chennai,Concert,1658,High
+2026-05-28,Chennai,Sports Event,2974,High
+2026-05-29,Bangalore,Sports Event,3163,High
+2026-05-30,Mumbai,Concert,1285,Medium
+2026-05-31,Kolkata,Concert,1322,Medium
+2026-06-01,Mumbai,Concert,1186,Medium
+2026-06-02,Bangalore,Religious Festival,648,Medium
+2026-06-03,Kolkata,Concert,1643,High
+2026-06-04,Mumbai,Sports Event,1811,High
+2026-06-05,Delhi,Concert,2407,High
+2026-06-06,Chennai,Religious Festival,3183,High
+2026-06-07,Bangalore,Concert,3214,High
+2026-06-08,Mumbai,Religious Festival,1764,High
+2026-06-09,Kolkata,Religious Festival,3462,High
+2026-06-10,Kolkata,Concert,1778,High
+2026-06-11,Chennai,Concert,3216,High
+2026-06-12,Kolkata,Sports Event,411,Low
+2026-06-13,Chennai,Concert,1349,Medium
+2026-06-14,Delhi,Concert,2383,High
+2026-06-15,Kolkata,Religious Festival,2263,High
+2026-06-16,Chennai,Concert,2557,High
+2026-06-17,Chennai,Concert,945,Medium
+2026-06-18,Bangalore,Sports Event,562,Low
+2026-06-19,Kolkata,Sports Event,2688,High
+2026-06-20,Kolkata,Concert,953,Medium
+2026-06-21,Mumbai,Sports Event,3239,High
+2026-06-22,Mumbai,Concert,2258,High
+2026-06-23,Delhi,Sports Event,1956,High
+2026-06-24,Delhi,Concert,2112,High
+2026-06-25,Bangalore,Religious Festival,2206,High
+2026-06-26,Delhi,Concert,2622,High
+2026-06-27,Bangalore,Religious Festival,2492,High
+2026-06-28,Delhi,Sports Event,550,Low
+2026-06-29,Delhi,Religious Festival,3488,High
+2026-06-30,Mumbai,Sports Event,1712,High
+2026-07-01,Chennai,Sports Event,325,Low
+2026-07-02,Kolkata,Concert,1165,Medium
+2026-07-03,Mumbai,Religious Festival,597,Low
+2026-07-04,Chennai,Concert,2937,High
+2026-07-05,Bangalore,Concert,2475,High
+2026-07-06,Delhi,Sports Event,491,Low
+2026-07-07,Delhi,Sports Event,1825,High
+2026-07-08,Delhi,Religious Festival,2773,High
+2026-07-09,Kolkata,Concert,3009,High
+2026-07-10,Bangalore,Religious Festival,443,Low
+2026-07-11,Kolkata,Religious Festival,1830,High
+2026-07-12,Delhi,Religious Festival,2691,High
+2026-07-13,Bangalore,Religious Festival,1672,High
+2026-07-14,Chennai,Concert,415,Low
+2026-07-15,Bangalore,Sports Event,2618,High
+2026-07-16,Delhi,Religious Festival,1958,High
+2026-07-17,Mumbai,Religious Festival,759,Medium
+2026-07-18,Chennai,Sports Event,1397,Medium
+2026-07-19,Kolkata,Sports Event,3324,High
+2026-07-20,Mumbai,Sports Event,1366,Medium
+2026-07-21,Delhi,Sports Event,3271,High
+2026-07-22,Kolkata,Concert,1863,High
+2026-07-23,Bangalore,Concert,2371,High
+2026-07-24,Bangalore,Sports Event,3071,High
+2026-07-25,Bangalore,Concert,2720,High
+2026-07-26,Chennai,Concert,2821,High
+2026-07-27,Kolkata,Religious Festival,2445,High
+2026-07-28,Chennai,Religious Festival,577,Low
+2026-07-29,Chennai,Religious Festival,563,Low
+2026-07-30,Delhi,Sports Event,744,Medium
+2026-07-31,Kolkata,Concert,821,Medium
+2026-08-01,Chennai,Concert,2410,High
+2026-08-02,Delhi,Religious Festival,1304,Medium
+2026-08-03,Delhi,Concert,2686,High
+2026-08-04,Mumbai,Sports Event,1430,Medium
+2026-08-05,Delhi,Religious Festival,908,Medium
+2026-08-06,Delhi,Religious Festival,3451,High
+2026-08-07,Kolkata,Religious Festival,793,Medium
+2026-08-08,Kolkata,Religious Festival,2604,High
+2026-08-09,Bangalore,Concert,3380,High
+2026-08-10,Kolkata,Concert,3026,High
+2026-08-11,Mumbai,Religious Festival,376,Low
+2026-08-12,Delhi,Concert,2237,High
+2026-08-13,Mumbai,Sports Event,2787,High
+2026-08-14,Mumbai,Concert,471,Low
+2026-08-15,Delhi,Concert,2567,High
+2026-08-16,Mumbai,Sports Event,1370,Medium
+2026-08-17,Chennai,Sports Event,2831,High
+2026-08-18,Delhi,Concert,2856,High
+2026-08-19,Bangalore,Religious Festival,823,Medium
+2026-08-20,Kolkata,Concert,3015,High
+2026-08-21,Delhi,Concert,2385,High
+2026-08-22,Mumbai,Concert,657,Medium
+2026-08-23,Mumbai,Sports Event,2070,High
+2026-08-24,Mumbai,Sports Event,2013,High
+2026-08-25,Chennai,Sports Event,2839,High
+2026-08-26,Chennai,Concert,625,Medium
+2026-08-27,Bangalore,Sports Event,1457,Medium
+2026-08-28,Chennai,Religious Festival,3326,High
+2026-08-29,Bangalore,Religious Festival,1165,Medium
+2026-08-30,Kolkata,Religious Festival,678,Medium
+2026-08-31,Delhi,Sports Event,822,Medium
+2026-09-01,Chennai,Sports Event,2762,High
+2026-09-02,Chennai,Religious Festival,1804,High
+2026-09-03,Mumbai,Religious Festival,2596,High
+2026-09-04,Chennai,Concert,3467,High
+2026-09-05,Mumbai,Sports Event,535,Low
+2026-09-06,Chennai,Religious Festival,2313,High
+2026-09-07,Kolkata,Concert,1048,Medium
+2026-09-08,Kolkata,Concert,2118,High
+2026-09-09,Mumbai,Concert,1088,Medium
+2026-09-10,Delhi,Religious Festival,2579,High
+2026-09-11,Mumbai,Concert,1791,High
+2026-09-12,Mumbai,Religious Festival,1550,High
+2026-09-13,Mumbai,Religious Festival,972,Medium
+2026-09-14,Bangalore,Concert,903,Medium
+2026-09-15,Kolkata,Concert,586,Low
+2026-09-16,Bangalore,Sports Event,1684,High
+2026-09-17,Mumbai,Sports Event,1273,Medium
+2026-09-18,Bangalore,Sports Event,3413,High
+2026-09-19,Mumbai,Religious Festival,1582,High
+2026-09-20,Chennai,Religious Festival,3440,High
+2026-09-21,Mumbai,Religious Festival,3216,High
+2026-09-22,Bangalore,Religious Festival,3145,High
+2026-09-23,Mumbai,Concert,493,Low
+2026-09-24,Chennai,Sports Event,2812,High
+2026-09-25,Kolkata,Concert,3059,High
+2026-09-26,Delhi,Concert,2130,High
+2026-09-27,Bangalore,Sports Event,2383,High
+2026-09-28,Kolkata,Concert,1457,Medium
+2026-09-29,Kolkata,Concert,2466,High
+2026-09-30,Mumbai,Sports Event,1592,High
+2026-10-01,Delhi,Religious Festival,1979,High
+2026-10-02,Chennai,Concert,509,Low
+2026-10-03,Delhi,Religious Festival,1093,Medium
+2026-10-04,Bangalore,Religious Festival,2899,High
+2026-10-05,Bangalore,Concert,555,Low
+2026-10-06,Kolkata,Religious Festival,3081,High
+2026-10-07,Chennai,Sports Event,2895,High
+2026-10-08,Delhi,Sports Event,750,Medium
+2026-10-09,Delhi,Sports Event,2965,High
+2026-10-10,Kolkata,Concert,744,Medium
+2026-10-11,Bangalore,Religious Festival,487,Low
+2026-10-12,Delhi,Sports Event,2826,High
+2026-10-13,Kolkata,Religious Festival,1637,High
+2026-10-14,Bangalore,Religious Festival,1320,Medium
+2026-10-15,Kolkata,Sports Event,427,Low
+2026-10-16,Delhi,Concert,1354,Medium
+2026-10-17,Kolkata,Concert,3295,High
+2026-10-18,Kolkata,Concert,511,Low
+2026-10-19,Delhi,Sports Event,2177,High
+2026-10-20,Mumbai,Sports Event,2027,High
+2026-10-21,Bangalore,Religious Festival,1211,Medium
+2026-10-22,Mumbai,Sports Event,2814,High
+2026-10-23,Delhi,Sports Event,660,Medium
+2026-10-24,Mumbai,Concert,2138,High
+2026-10-25,Mumbai,Concert,2820,High
+2026-10-26,Kolkata,Religious Festival,2778,High
+2026-10-27,Kolkata,Religious Festival,2241,High
+2026-10-28,Chennai,Concert,2085,High
+2026-10-29,Delhi,Religious Festival,2195,High
+2026-10-30,Delhi,Sports Event,797,Medium
+2026-10-31,Bangalore,Concert,1639,High
+2026-11-01,Delhi,Concert,2037,High
+2026-11-02,Bangalore,Concert,1748,High
+2026-11-03,Delhi,Religious Festival,2182,High
+2026-11-04,Chennai,Religious Festival,998,Medium
+2026-11-05,Bangalore,Concert,1638,High
+2026-11-06,Delhi,Religious Festival,2923,High
+2026-11-07,Delhi,Religious Festival,3035,High
+2026-11-08,Mumbai,Religious Festival,1785,High
+2026-11-09,Delhi,Sports Event,1002,Medium
+2026-11-10,Bangalore,Religious Festival,2976,High
+2026-11-11,Delhi,Religious Festival,2311,High
+2026-11-12,Bangalore,Concert,2196,High
+2026-11-13,Bangalore,Sports Event,2980,High
+2026-11-14,Chennai,Concert,2298,High
+2026-11-15,Delhi,Sports Event,2353,High
+2026-11-16,Kolkata,Sports Event,434,Low
+2026-11-17,Chennai,Concert,2388,High
+2026-11-18,Bangalore,Concert,364,Low
+2026-11-19,Delhi,Religious Festival,651,Medium
+2026-11-20,Kolkata,Sports Event,2741,High
+2026-11-21,Chennai,Concert,1903,High
+2026-11-22,Chennai,Religious Festival,1553,High
+2026-11-23,Delhi,Concert,3476,High
+2026-11-24,Bangalore,Sports Event,2678,High
+2026-11-25,Kolkata,Sports Event,2782,High
+2026-11-26,Kolkata,Religious Festival,350,Low
+2026-11-27,Bangalore,Concert,2096,High
+2026-11-28,Delhi,Concert,2790,High
+2026-11-29,Mumbai,Religious Festival,3130,High
+2026-11-30,Delhi,Concert,3145,High
+2026-12-01,Kolkata,Sports Event,794,Medium
+2026-12-02,Chennai,Religious Festival,304,Low
+2026-12-03,Delhi,Concert,1395,Medium
+2026-12-04,Mumbai,Concert,3102,High
+2026-12-05,Chennai,Sports Event,2164,High
+2026-12-06,Mumbai,Sports Event,309,Low
+2026-12-07,Mumbai,Religious Festival,2245,High
+2026-12-08,Delhi,Sports Event,3013,High
+2026-12-09,Mumbai,Concert,1757,High
+2026-12-10,Chennai,Sports Event,1330,Medium
+2026-12-11,Bangalore,Sports Event,359,Low
+2026-12-12,Delhi,Concert,1452,Medium
+2026-12-13,Kolkata,Concert,2845,High
+2026-12-14,Delhi,Religious Festival,669,Medium
+2026-12-15,Bangalore,Sports Event,2118,High
+2026-12-16,Mumbai,Concert,870,Medium
+2026-12-17,Bangalore,Concert,1986,High
+2026-12-18,Bangalore,Religious Festival,3360,High
+2026-12-19,Mumbai,Concert,1196,Medium
+2026-12-20,Mumbai,Religious Festival,1504,High
+2026-12-21,Mumbai,Sports Event,2914,High
+2026-12-22,Chennai,Religious Festival,631,Medium
+2026-12-23,Delhi,Sports Event,1970,High
+2026-12-24,Chennai,Concert,1240,Medium
+2026-12-25,Delhi,Sports Event,1768,High
+2026-12-26,Delhi,Religious Festival,2167,High
+2026-12-27,Bangalore,Sports Event,639,Medium
+2026-12-28,Delhi,Sports Event,2598,High
+2026-12-29,Delhi,Sports Event,509,Low
+2026-12-30,Kolkata,Sports Event,1432,Medium
+2026-12-31,Delhi,Religious Festival,530,Low
+2027-01-01,Kolkata,Concert,2216,High
+2027-01-02,Bangalore,Concert,919,Medium
+2027-01-03,Chennai,Concert,1011,Medium
+2027-01-04,Bangalore,Concert,701,Medium
+2027-01-05,Mumbai,Concert,661,Medium
+2027-01-06,Bangalore,Religious Festival,498,Low
+2027-01-07,Delhi,Concert,2987,High
+2027-01-08,Kolkata,Sports Event,3028,High
+2027-01-09,Chennai,Religious Festival,382,Low
+2027-01-10,Delhi,Concert,1115,Medium
+2027-01-11,Mumbai,Concert,1197,Medium
+2027-01-12,Chennai,Sports Event,2306,High
+2027-01-13,Delhi,Concert,1731,High
+2027-01-14,Delhi,Religious Festival,2549,High
+2027-01-15,Chennai,Sports Event,3359,High
+2027-01-16,Kolkata,Religious Festival,3145,High
+2027-01-17,Kolkata,Sports Event,3318,High
+2027-01-18,Chennai,Concert,2931,High
+2027-01-19,Kolkata,Religious Festival,767,Medium
+2027-01-20,Mumbai,Sports Event,931,Medium
+2027-01-21,Chennai,Concert,3241,High
+2027-01-22,Chennai,Religious Festival,3462,High
+2027-01-23,Delhi,Concert,949,Medium
+2027-01-24,Mumbai,Concert,510,Low
+2027-01-25,Chennai,Concert,2351,High
+2027-01-26,Chennai,Sports Event,2276,High
+2027-01-27,Chennai,Sports Event,1248,Medium
+2027-01-28,Mumbai,Sports Event,1297,Medium
+2027-01-29,Mumbai,Religious Festival,1991,High
+2027-01-30,Kolkata,Concert,3392,High
+2027-01-31,Chennai,Concert,576,Low
+2027-02-01,Chennai,Concert,2950,High
+2027-02-02,Bangalore,Sports Event,3003,High
+2027-02-03,Mumbai,Concert,3267,High
+2027-02-04,Kolkata,Sports Event,1593,High
+2027-02-05,Bangalore,Concert,1192,Medium
+2027-02-06,Kolkata,Sports Event,1229,Medium
+2027-02-07,Mumbai,Sports Event,1296,Medium
+2027-02-08,Kolkata,Sports Event,1785,High
+2027-02-09,Chennai,Concert,1761,High
+2027-02-10,Delhi,Concert,414,Low
+2027-02-11,Mumbai,Concert,2655,High
+2027-02-12,Kolkata,Concert,3383,High
+2027-02-13,Chennai,Sports Event,1929,High
+2027-02-14,Delhi,Sports Event,1167,Medium
+2027-02-15,Mumbai,Concert,2098,High
+2027-02-16,Mumbai,Religious Festival,3210,High
+2027-02-17,Kolkata,Concert,1112,Medium
+2027-02-18,Kolkata,Religious Festival,2208,High
+2027-02-19,Chennai,Sports Event,623,Medium
+2027-02-20,Mumbai,Religious Festival,3487,High
+2027-02-21,Bangalore,Sports Event,1443,Medium
+2027-02-22,Mumbai,Sports Event,1828,High
+2027-02-23,Mumbai,Concert,2377,High
+2027-02-24,Mumbai,Religious Festival,1227,Medium
+2027-02-25,Mumbai,Concert,1199,Medium
+2027-02-26,Delhi,Religious Festival,2509,High
+2027-02-27,Bangalore,Religious Festival,416,Low
+2027-02-28,Kolkata,Concert,1343,Medium
+2027-03-01,Delhi,Sports Event,486,Low
+2027-03-02,Chennai,Sports Event,2285,High
+2027-03-03,Bangalore,Concert,647,Medium
+2027-03-04,Delhi,Sports Event,829,Medium
+2027-03-05,Kolkata,Sports Event,2111,High
+2027-03-06,Kolkata,Religious Festival,422,Low
+2027-03-07,Chennai,Sports Event,3333,High
+2027-03-08,Chennai,Sports Event,3396,High
+2027-03-09,Chennai,Sports Event,3295,High
+2027-03-10,Kolkata,Religious Festival,3297,High
+2027-03-11,Bangalore,Concert,3351,High
+2027-03-12,Mumbai,Religious Festival,1374,Medium
+2027-03-13,Delhi,Sports Event,2505,High
+2027-03-14,Kolkata,Sports Event,3140,High
+2027-03-15,Mumbai,Sports Event,701,Medium
+2027-03-16,Delhi,Concert,2553,High
+2027-03-17,Delhi,Concert,1091,Medium
+2027-03-18,Mumbai,Religious Festival,541,Low
+2027-03-19,Kolkata,Concert,476,Low
+2027-03-20,Bangalore,Sports Event,929,Medium
+2027-03-21,Mumbai,Religious Festival,3257,High
+2027-03-22,Delhi,Sports Event,1414,Medium
+2027-03-23,Kolkata,Concert,686,Medium
+2027-03-24,Bangalore,Sports Event,3446,High
+2027-03-25,Bangalore,Religious Festival,492,Low
+2027-03-26,Delhi,Religious Festival,2420,High
+2027-03-27,Chennai,Religious Festival,1326,Medium
+2027-03-28,Kolkata,Religious Festival,2386,High
+2027-03-29,Bangalore,Religious Festival,514,Low
+2027-03-30,Chennai,Religious Festival,1366,Medium
+2027-03-31,Chennai,Religious Festival,3457,High
+2027-04-01,Chennai,Religious Festival,3176,High
+2027-04-02,Delhi,Concert,2669,High
+2027-04-03,Bangalore,Concert,3302,High
+2027-04-04,Bangalore,Religious Festival,1321,Medium
+2027-04-05,Delhi,Concert,1082,Medium
+2027-04-06,Chennai,Concert,3333,High
+2027-04-07,Mumbai,Religious Festival,3205,High
+2027-04-08,Mumbai,Sports Event,2750,High
+2027-04-09,Mumbai,Religious Festival,1244,Medium
+2027-04-10,Delhi,Concert,1777,High
+2027-04-11,Mumbai,Sports Event,2667,High
+2027-04-12,Chennai,Concert,1871,High
+2027-04-13,Kolkata,Sports Event,374,Low
+2027-04-14,Bangalore,Concert,2332,High
+2027-04-15,Kolkata,Religious Festival,794,Medium
+2027-04-16,Mumbai,Concert,2679,High
+2027-04-17,Bangalore,Concert,1955,High
+2027-04-18,Delhi,Concert,3263,High
+2027-04-19,Kolkata,Sports Event,3247,High
+2027-04-20,Delhi,Sports Event,2057,High
+2027-04-21,Kolkata,Sports Event,2052,High
+2027-04-22,Chennai,Concert,443,Low
+2027-04-23,Kolkata,Sports Event,1723,High
+2027-04-24,Kolkata,Sports Event,3061,High
+2027-04-25,Chennai,Sports Event,1246,Medium
+2027-04-26,Delhi,Concert,897,Medium
+2027-04-27,Kolkata,Concert,3133,High
+2027-04-28,Mumbai,Concert,1092,Medium
+2027-04-29,Mumbai,Sports Event,1633,High
+2027-04-30,Mumbai,Concert,1225,Medium
+2027-05-01,Bangalore,Sports Event,2553,High
+2027-05-02,Delhi,Sports Event,1535,High
+2027-05-03,Delhi,Concert,1090,Medium
+2027-05-04,Delhi,Religious Festival,2844,High
+2027-05-05,Chennai,Sports Event,3228,High
+2027-05-06,Bangalore,Sports Event,451,Low
+2027-05-07,Bangalore,Sports Event,2954,High
+2027-05-08,Mumbai,Concert,3346,High
+2027-05-09,Mumbai,Sports Event,3239,High
+2027-05-10,Chennai,Religious Festival,2200,High
+2027-05-11,Delhi,Sports Event,3477,High
+2027-05-12,Mumbai,Religious Festival,547,Low
+2027-05-13,Kolkata,Religious Festival,2915,High
+2027-05-14,Bangalore,Religious Festival,816,Medium
+2027-05-15,Mumbai,Sports Event,1304,Medium
